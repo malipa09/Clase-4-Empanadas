@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+<body>
+    <!-- Formularios  -->
+    <h1>Registro</h1>
+    <form>
+        <div>
+            <!-- Label se usa para describir que debe ingresar en un campo -->
+            <label for="fullname">Nombre completo:</label>
+            <input type="text" id="fullname">
+        </div>
+        
+        <div>
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email">
+        </div>
+        
+        <div>
+            <label for="pais">Selecciona el país:</label>
+            <select id="pais">
+                <option value="AR">Argentina</option>
+                <option value="BR">Brasil</option>
+                <option value="CO">Colombia</option>
+                <option value="CL">Chile</option>
+                <option value="VE">Venezuela</option>
+                <option value="0" selected disabled>No seleccionado</option>
+            </select>
+        </div>
+        <div>
+            <label for="description">Ingrese una drscripción:</label>
+            <textarea name="" id="description"></textarea>
+        </div>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+</body>
+</html>
